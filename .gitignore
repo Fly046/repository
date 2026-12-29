@@ -1,0 +1,5 @@
+upload/
+packages/*
+!packages/.gitkeep
+images/*
+!images/.gitkeep
