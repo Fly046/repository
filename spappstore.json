@@ -2,5 +2,20 @@
   "format": 1,
   "name": "My Sensus apps",
   "discoverable": false,
-  "apps": []
+  "apps": [
+    {
+      "id": "0x000000DB",
+      "name": "CarPlay Full",
+      "version": "0.5.1",
+      "versionCode": 19,
+      "summary": "Full-screen CarPlay for IHU 3.2 (upstream nis057489 0.5.1)",
+      "author": "nis057489",
+      "url": "https://github.com/Fly046/repository/releases/download/v0.5.1/0x000000DB-0.5.1.zip",
+      "size": 455127,
+      "sha256": "dc401126de66037d4919a3a306d013792ddf5956d70786f790820cab69ed57e1",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
 }
